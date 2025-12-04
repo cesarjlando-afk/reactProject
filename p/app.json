@@ -1,0 +1,14 @@
+{
+  "expo": {
+    "name": "Meu React",
+    "slug": "meu-react",
+    "version": "1.0.1",
+    "icon": "./assets/icon.png",
+    "android": {
+      "package": "com.cesarlando.meureact",
+      "versionCode": 2
+    }
+  }
+}
+
+
